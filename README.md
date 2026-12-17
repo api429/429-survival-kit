@@ -16,7 +16,19 @@
 # 429 Survival Kit
 
 **Stop retry storms.** Tell rate limits, quota caps and provider overloads apart, and handle each one correctly.
-Works with any OpenAI-compatible endpoint: OpenAI, local servers (llama.cpp server, vLLM, Ollama), other gateways and [API429](https://client.api429.com/client/registration?ref=tca4xm29&utm_source=github&utm_medium=readme&utm_campaign=kit_readme).
+Works with any OpenAI-compatible endpoint: OpenAI, local servers (llama.cpp server, vLLM, Ollama), other gateways and [API429](https://client.api429.com/client/registration?ref=tca4xm29&utm_source=github&utm_medium=readme&utm_campaign=429-survival-kit&utm_content=guide).
+
+## Try it offline
+
+Classify three 429 responses before deciding whether to retry.
+
+```sh
+python3 -B check.py
+```
+
+![Excerpt from the offline run](offline-preview.png)
+
+[Open the guide](https://api429.com/docs?utm_source=github&utm_medium=readme&utm_campaign=429-survival-kit&utm_content=quickstart)
 
 > **Status: early preview.** The copy-paste snippet below works today. The packaged Python and Node versions are being added, so star or watch the repo to get notified.
 
@@ -119,7 +131,7 @@ The kit only needs a base URL and a key:
 
 The kit is maintained by the team behind **API429**, an AI API gateway: one OpenAI-compatible key and one balance for GPT, Claude, Gemini, Grok, plus image, video and voice models, with public per-model prices.
 
-1. **[Create an API429 account](https://client.api429.com/client/registration?ref=tca4xm29&utm_source=github&utm_medium=readme&utm_campaign=kit_readme)**
+1. **[Create an API429 account](https://client.api429.com/client/registration?ref=tca4xm29&utm_source=github&utm_medium=readme&utm_campaign=429-survival-kit&utm_content=guide)**
 2. Create a key in the dashboard.
 3. Set `OPENAI_BASE_URL=https://gateway.api429.com/v1` and use your API429 key.
 4. Check which models your key can use: `GET /v1/models`.
